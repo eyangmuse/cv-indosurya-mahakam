@@ -195,6 +195,31 @@
     html{scroll-behavior:auto}
     .btn{transition:none}
   }
+
+  /* Katalog PDF 2015 */
+  .catalog{margin-top:clamp(36px,5vw,56px)}
+  .cat-chips{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 6px}
+  .catalog-group{margin-top:34px;border-top:1px solid var(--line);padding-top:26px}
+  .catalog-group h3{font-family:var(--serif);font-size:clamp(1.4rem,3vw,1.9rem);margin:0 0 4px}
+  .catalog-group .tagline{color:var(--muted);font-style:italic;margin:0 0 14px}
+  .catalog-products{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px 22px}
+  .catalog-products li{padding:10px 0;border-bottom:1px dashed var(--line);font-size:.95rem;line-height:1.5}
+  .catalog-products b{color:var(--ink)}
+  .catalog-products .desc{color:var(--muted)}
+  .range-note{color:var(--muted);font-size:.9rem;margin:12px 0 0}
+  .spec-wrap{margin-top:clamp(40px,5vw,60px);border-top:1px solid var(--line);padding-top:28px}
+  .spec-wrap h3{font-family:var(--serif);font-size:clamp(1.35rem,3vw,1.8rem);margin:0 0 6px}
+  .spec-wrap p{color:var(--muted)}
+  .spec-table{width:100%;border-collapse:collapse;font-size:.88rem;margin-top:16px}
+  .spec-table caption{text-align:left;font-weight:700;color:var(--ink);padding:10px 0 6px;font-size:1rem}
+  .spec-table th,.spec-table td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  .spec-table th{background:var(--sand);font-weight:700}
+  .spec-scroll{overflow-x:auto}
+  .about-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-top:22px}
+  .about-stats div{border:1px solid var(--line);border-radius:12px;padding:14px}
+  .about-stats b{display:block;font-family:var(--serif);font-size:1.25rem}
+  .about-stats span{color:var(--muted);font-size:.88rem}
+
 </style>
 </head>
 <body>
@@ -266,9 +291,12 @@
             <h2>Dari perkebunan rotan, menjadi furniture kelas dunia</h2>
           </div>
           <div class="about-copy">
-            <p><strong>CV. Indosurya Mahakam didirikan pada tahun 1988</strong> sebagai pemasok bahan baku rotan, khususnya <strong>Rotan Pulut</strong>. Dengan perkebunan rotan milik sendiri, perusahaan mengendalikan kualitas bahan sejak dari sumbernya.</p>
+            <p><strong>CV. Indosurya Mahakam didirikan pada tahun 1988</strong> sebagai pemasok bahan baku rotan, khususnya <strong>Rotan Pulut</strong>. Perusahaan menjalankan perkebunan rotan milik sendiri selama hampir satu dekade, sehingga mengendalikan kualitas bahan sejak dari sumbernya.</p>
+            <p>Area produksi seluas <strong>646.000 sq ft</strong> — termasuk gedung pabrik <strong>484.400 sq ft</strong> dan showroom <strong>10.800 sq ft</strong> — didukung <strong>1.450 karyawan</strong> yang kompeten, untuk produksi maksimal dalam waktu seminimal mungkin.</p>
             <p>Seiring waktu, keahlian itu berkembang menjadi produksi <strong>furniture indoor rotan berkualitas tinggi</strong> — memadukan rangka kayu pilihan, anyaman tangan yang rapi, dan desain yang mengikuti selera pasar internasional.</p>
             <p>Pabrik dan showroom kami berada di <strong>Cirebon</strong>, kota yang dikenal sebagai rumah bagi produsen furniture rotan terbaik di dunia — tempat tradisi anyaman bertemu standar produksi modern.</p>
+            <p><strong>Indigo Loom</strong> adalah anyaman buatan mesin dari kertas; teknik pewarnaan dan finishing dikembangkan hingga menghasilkan tekstur warna eksotis. Kesulitan menerapkan loom pada kursi melengkung melahirkan <strong>Exotic Loom</strong> — loom anyaman tangan yang menyempurnakan kursi melengkung.</p>
+            <p>Hingga kini, furniture Indosurya diekspor ke <strong>Eropa, Amerika Serikat, Australia, dan Timur Tengah</strong> melalui kerja sama dengan mitra bisnis terpercaya di seluruh dunia.</p>
           </div>
           <div class="timeline">
             <div class="tl-row">
@@ -282,6 +310,10 @@
             <div class="tl-row">
               <b>Pelopor</b>
               <div><h3>Eceng gondok &amp; abaka</h3><p>Pelopor furniture eceng gondok (water hyacinth) dan abaka di Indonesia, dengan inovasi NWG dan Indigo Loom / Exotic Loom.</p></div>
+            </div>
+            <div class="tl-row">
+              <b>Ekspor</b>
+              <div><h3>Ke Eropa, Amerika Serikat, Australia &amp; Timur Tengah</h3><p>Ekspor furniture ke empat wilayah utama dunia melalui kemitraan dengan mitra bisnis internasional.</p></div>
             </div>
           </div>
         </div>
@@ -365,6 +397,240 @@
         <span>Kursi samping</span>
         <span>Meja konsol &amp; cermin</span>
         <span>Rak buku / bookcase</span>
+      </div>
+      <div class="catalog" id="katalog-pdf">
+        <h3 style="font-family:var(--serif);font-size:clamp(1.35rem,3vw,1.8rem);margin:0">Katalog 2015 — 5 Koleksi</h3>
+        <p style="color:var(--muted)">Lima koleksi dari Indosurya Mahakam Magazine (2015). Pilih koleksi untuk melihat produknya:</p>
+        <div class="cat-chips" role="group" aria-label="Filter koleksi katalog">
+          <button class="chip cat-chip" data-collection="all" aria-pressed="true">Semua Koleksi</button>
+          <button class="chip cat-chip" data-collection="rattan" aria-pressed="false">Rattan</button>
+          <button class="chip cat-chip" data-collection="paper-loom" aria-pressed="false">Paper Loom</button>
+          <button class="chip cat-chip" data-collection="bistro" aria-pressed="false">Bistro</button>
+          <button class="chip cat-chip" data-collection="wooden" aria-pressed="false">Wooden</button>
+          <button class="chip cat-chip" data-collection="rope" aria-pressed="false">Rope</button>
+        </div>
+        <div class="catalog-group" data-collection="rattan">
+          <h3>Rattan</h3>
+          <p class="tagline">Tradition Meets Tomorrow</p>
+          <ul class="catalog-products">
+            <li><b>Yorkshire</b> — <span class="desc">Vintage Look — dari rotan pole yang khas</span></li>
+            <li><b>Eleanor</b> — <span class="desc">Comfortable Support — untuk bersantai dengan gaya</span></li>
+            <li><b>Jubilee</b> — <span class="desc">Pure Craftmanship — dalam desain timeless</span></li>
+            <li><b>Brooklyn</b> — <span class="desc">Luxurious Leather Weave — dalam warna elegan</span></li>
+            <li><b>Jannick</b> — <span class="desc">Stylish Design — dalam finishing hangat</span></li>
+            <li><b>Salem</b> — <span class="desc">Rattan Pole Chairs — dengan tampilan klasik</span></li>
+            <li><b>Ariane</b> — <span class="desc">Bringing Retro Back Into Perspective</span></li>
+            <li><b>Kimberly</b> — <span class="desc">Romantic Dining Set — dalam nuansa abu-abu yang kaya</span></li>
+            <li><b>Amarillo</b> — <span class="desc">Elegant Dining — melengkapi gaya Anda</span></li>
+            <li><b>Einar</b> — <span class="desc">Subtle White Weave — dalam ukuran compact</span></li>
+            <li><b>Freya</b> — <span class="desc">Scandinavian Dining Chair — dengan sandaran melengkung</span></li>
+            <li><b>Hartley</b> — <span class="desc">Natural Kubu Color — menghangatkan pengalaman makan Anda</span></li>
+            <li><b>Brady</b> — <span class="desc">Beautiful Spokes — dalam gaya tropis</span></li>
+            <li><b>Dumas</b> — <span class="desc">Nostalgic Design — dan bantalan yang nyaman</span></li>
+            <li><b>Pampa</b> — <span class="desc">Iconic Chair — dengan kenyamanan maksimal</span></li>
+            <li><b>Vidalia</b> — <span class="desc">Smooth Arm — dengan warna cokelat yang tegas</span></li>
+            <li><b>Rochester</b> — <span class="desc">High Back Dining — dan anyaman romantis</span></li>
+            <li><b>Seldon</b> — <span class="desc">Grand Living Set — kenyamanan sebagai prioritas</span></li>
+            <li><b>Amaris</b> — <span class="desc">Curvy Living Set — dalam anyaman putih yang lembut</span></li>
+            <li><b>Caspian</b> — <span class="desc">Dining Table, Coffee Table, Side Table, Sofa Table</span></li>
+          </ul>
+        </div>
+        <div class="catalog-group" data-collection="paper-loom">
+          <h3>Paper Loom</h3>
+          <p class="tagline">British Origin, Worldwide Love</p>
+          <ul class="catalog-products">
+            <li><b>Altair</b> — <span class="desc">Danish Dining Experience</span></li>
+            <li><b>Troy</b> — <span class="desc">Iconic Shape — dengan kenyamanan luar biasa, dibalut Italian paper loom</span></li>
+            <li><b>Rococo</b> — <span class="desc">Beautiful Weaving — dengan detail halus</span></li>
+            <li><b>Palmer</b> — <span class="desc">Natural Paper Loom — bertemu gaya modern</span></li>
+            <li><b>Homestead</b> — <span class="desc">Modern Style — dengan kenyamanan yang biasa</span></li>
+            <li><b>Livia</b> — <span class="desc">Comfortable Upholstered — dalam back loom yang indah</span></li>
+            <li><b>Portman</b> — <span class="desc">Dining Side Chair — Indigo Loom</span></li>
+            <li><b>Portland</b> — <span class="desc">Dining Side Chair — Indigo Loom</span></li>
+          </ul>
+        </div>
+        <div class="catalog-group" data-collection="bistro">
+          <h3>Bistro</h3>
+          <p class="tagline">For a Taste of Paris in Your Balcony</p>
+          <ul class="catalog-products">
+            <li><b>Carnival</b> — <span class="desc">Dining Arm Chair &amp; Round Dining Table</span></li>
+            <li><b>Clyde</b> — <span class="desc">Dining Arm Chair &amp; Round Dining Table</span></li>
+            <li><b>Harbor</b> — <span class="desc">Dining Arm Chair &amp; Round Dining Table</span></li>
+            <li><b>Lady</b> — <span class="desc">Dining Side Chair &amp; Square Dining Table</span></li>
+            <li><b>Magnolia</b> — <span class="desc">Dining Arm Chair &amp; Square Dining Table</span></li>
+            <li><b>Oxon</b> — <span class="desc">Dining Side Chair &amp; Square Dining Table</span></li>
+            <li><b>Reston</b> — <span class="desc">Dining Side Chair &amp; Round Dining Table</span></li>
+            <li><b>Sudley</b> — <span class="desc">Dining Arm Chair &amp; Square Dining Table</span></li>
+            <li><b>Sydney</b> — <span class="desc">Dining Arm Chair &amp; Square Dining Table</span></li>
+            <li><b>Tucson</b> — <span class="desc">Dining Side Chair &amp; Round Dining Table</span></li>
+          </ul>
+        </div>
+        <div class="catalog-group" data-collection="wooden">
+          <h3>Wooden</h3>
+          <p class="tagline">Bringing Nature Home</p>
+          <ul class="catalog-products">
+            <li><b>Roro</b> — <span class="desc">Contrast — blends with round edges</span></li>
+            <li><b>Terracio</b> — <span class="desc">Weathered Grey — dalam desain mid century</span></li>
+            <li><b>Hamilton</b> — <span class="desc">American Style — redefined</span></li>
+            <li><b>Chantal</b> — <span class="desc">Simple Design — dalam finishing yang kuat</span></li>
+            <li><b>Premiere</b> — <span class="desc">Warm Colors — to brighten up your home</span></li>
+            <li><b>Miguel</b> — <span class="desc">Dining Table, Coffee Table, Side Table, Sofa Table — juga Miguel Table Base</span></li>
+          </ul>
+          <p class="range-note">Rangkaian lengkap Roro: Mirror, Chest with 4 Drawers, Night Stand, King Bed 180x200, TV Cabinet, Wardrobe with 5 Drawers with 4 Doors, Side Board with Low Cabinet with Dining Table 180x90 cm, Coffee Table, End Table, 3 Doors and 3 Drawers, 4 Doors and 2 Drawers. Terracio: Coffee Table with 2 Drawers, TV Cabinet with 2 Drawers and 2 Niches, Mirror, Chest with 4 Drawers, End Table with 1 Drawer, King Bed 180x200 cm, Storage Cupboard with 4 Doors, Side Board with 3 Doors, Console Table with 2 Drawers, Dining Table 180x90 cm and 4 Drawers and 3 Drawers. Hamilton: High Dresser, Cabinet, Low Dresser, Sideboard, Coffee Table, TV Cabinet, End Table, Night Stand. Chantal: Large / Medium / Small Cabinet, Coffee Table, TV Cabinet, End Table, Night Stand. Premiere: Low TV Stand, Sideboard, Small / Medium / Large Cabinet.</p>
+        </div>
+        <div class="catalog-group" data-collection="rope">
+          <h3>Rope</h3>
+          <p class="tagline">Life Is Better In Color</p>
+          <ul class="catalog-products">
+            <li><b>Lenovo</b> — <span class="desc">Lounging Experience — in style</span></li>
+            <li><b>Fontaine</b> — <span class="desc">Brighten Up — your dining area</span></li>
+            <li><b>Nabire</b> — <span class="desc">Modern Look — meets sophisticated weave</span></li>
+            <li><b>Leon</b> — <span class="desc">Bringing Outdoor Experience — into your dining room</span></li>
+            <li><b>Renova</b> — <span class="desc">Fusion — of classic and modern</span></li>
+            <li><b>Evelyn</b> — <span class="desc">Dining Arm Chair</span></li>
+            <li><b>Cadiz</b> — <span class="desc">Dining Side Chair</span></li>
+            <li><b>Jacqueline</b> — <span class="desc">Dining Arm Chair</span></li>
+            <li><b>Jardin</b> — <span class="desc">Dining Arm Chair</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="spec-wrap" id="spesifikasi">
+        <h3>Spesifikasi</h3>
+        <p>Ukuran (P x L x T) dan material sesuai halaman spesifikasi Indosurya Mahakam Magazine (2015), hlm. 124–136. Dimensi dalam cm.</p>
+        <div class="spec-scroll"><table class="spec-table">
+          <caption>Rattan</caption>
+          <thead><tr><th>Produk</th><th>Kode</th><th>Material / Finishing</th><th>Dimensi</th></tr></thead>
+          <tbody>
+            <tr><td>Yorkshire — Dining Side Chair</td><td>ISM-15008</td><td>Semambu — Natural; Core 10 mm — Natural; New Madagaskar A08 Vintage</td><td>50 x 61 x 92 cm</td></tr>
+            <tr><td>Yorkshire — Dining Table Base</td><td>ISM-15009</td><td>Semambu — Natural; Core 10 mm — Natural</td><td>76 x 76 x 75 cm</td></tr>
+            <tr><td>Eleanor — Living Arm Chair</td><td>ISM-15002</td><td>Rattan — Old Grey; Wicker 5 mm — Old Grey; Sorento A01 Grey</td><td>87 x 93 x 94 cm</td></tr>
+            <tr><td>Eleanor — 2 Seater</td><td>ISM-15003</td><td>Rattan — Old Grey; Wicker 5 mm — Old Grey; Sorento A01 Grey</td><td>157 x 93 x 94 cm</td></tr>
+            <tr><td>Jubilee — Living Arm Chair</td><td>ISM-15024</td><td>Rattan — Antique Brown; Wicker 5 mm — Antique Brown; Panama G42 Dark Brown</td><td>70 x 80 x 88 cm</td></tr>
+            <tr><td>Jubilee — 2 Seater</td><td>ISM-15025</td><td>Rattan — Antique Brown; Wicker 5 mm — Antique Brown; Panama G42 Dark Brown</td><td>121 x 80 x 88 cm</td></tr>
+            <tr><td>Brooklyn — Dining Side Chair</td><td>ISM-15013</td><td>Semambu — Natural; Leather 6 mm — Umber; New Madagaskar A08 Vintage</td><td>56 x 64 x 88 cm</td></tr>
+            <tr><td>Salem — Dining Side Chair</td><td>ISM-15028</td><td>Rattan — Old Grey; Panama G42 Dark Brown</td><td>48 x 56 x 91 cm</td></tr>
+            <tr><td>Hartley — Dining Side Chair</td><td>ISM-13095</td><td>Mahogany — Grey; Kubu — Grey; Faithfull 181 Light Grey</td><td>57 x 64 x 98 cm</td></tr>
+            <tr><td>Hartley — Rect. Dining Table Base</td><td>ISM-13099</td><td>Mahogany — Grey; Kubu — Grey</td><td>107 x 54 x 76 cm</td></tr>
+            <tr><td>Brady — Dining Side Chair</td><td>ISM-11418</td><td>Rattan; Grey Kallex — Natural; Wifera 081 Brown</td><td>58,5 x 68,5 x 99 cm</td></tr>
+            <tr><td>Brady — Dining Table Base</td><td>ISM-11428</td><td>Rattan; Grey Kallex — Natural</td><td>57 x 57 x 75 cm</td></tr>
+            <tr><td>Ariane — Dining Arm Chair</td><td>ISM-15029</td><td>Semambu — Natural</td><td>66 x 63 x 91 cm</td></tr>
+            <tr><td>Jannick — Dining Arm Chair</td><td>ISM-15030</td><td>Semambu — Natural</td><td>54,5 x 68 x 87 cm</td></tr>
+            <tr><td>Kimberly — Dining Side Chair</td><td>ISM-11028</td><td>Rattan — Rustic Grey; NWG 3 mm — Rustic Grey; Wifera 091 Black</td><td>47 x 70 x 96,5 cm</td></tr>
+            <tr><td>Kimberly — Dining Table Base</td><td>ISM-11030</td><td>Rattan — Rustic Grey; NWG 3 mm — Rustic Grey</td><td>54,5 x 54,5 x 75 cm</td></tr>
+            <tr><td>Amarillo — Dining Arm Chair</td><td>ISM-11398</td><td>Rattan — Rustic Grey; NWG 3 mm — Rustic Grey; Wifera 161 Taupe</td><td>66 x 65 x 89 cm</td></tr>
+            <tr><td>Amarillo — Dining Table Base</td><td>ISM-11399</td><td>Rattan — Rustic Grey; NWG 3 mm — Rustic Grey</td><td>54,4 x 54,4 x 75 cm</td></tr>
+            <tr><td>Einar — Dining Side Chair</td><td>ISM-14046</td><td>Mahogany — Rustic Old Grey; Wicker 3 mm — White Wash; Faithfull 181 Light Grey</td><td>51 x 60 x 96 cm</td></tr>
+            <tr><td>Freya — Dining Arm Chair</td><td>ISM-14048</td><td>Mahogany — Rustic Old Grey; Wicker 3 mm — White Wash; Faithfull 181 Light Grey</td><td>55 x 60 x 80 cm</td></tr>
+            <tr><td>Dumas — Living Arm Chair</td><td>ISM-11417</td><td>Rattan; Grey Kallex — Natural; Wifera 081 Brown</td><td>87 x 99 x 87 cm</td></tr>
+            <tr><td>Dumas — Love Seat</td><td>ISM-11425</td><td>Rattan; Grey Kallex — Natural; Wifera 081 Brown</td><td>160 x 99 x 87 cm</td></tr>
+            <tr><td>Dumas — Coffee Table</td><td>ISM-11426</td><td>Rattan; Grey Kallex — Natural; Wifera 081 Brown</td><td>68,5 x 117 x 44 cm</td></tr>
+            <tr><td>Dumas — End Table</td><td>ISM-11427</td><td>Rattan; Grey Kallex — Natural; Wifera 081 Brown</td><td>56 x 56 x 58,5 cm</td></tr>
+            <tr><td>Pampa — Lounge Chair</td><td>ISM-11394</td><td>CL Rattan — Natural; Wifera 081 Brown</td><td>118 x 107 x 91,5 cm</td></tr>
+            <tr><td>Pampa — Ottoman</td><td>ISM-11395</td><td>CL Rattan — Natural; Wifera 081 Brown</td><td>65 x 65 x 45 cm</td></tr>
+            <tr><td>Vidalia — Dining Arm Chair</td><td>ISM-11405</td><td>Rattan — Cigar Brown; Wifera 081 Brown</td><td>56,5 x 56,5 x 90 cm</td></tr>
+            <tr><td>Vidalia — Dining Table Base</td><td>ISM-11406</td><td>Rattan — Cigar Brown</td><td>76 x 76 x 75 cm</td></tr>
+            <tr><td>Rochester — Dining Arm Chair</td><td>ISM-13108</td><td>Rattan; Kubu — Grey; Faithfull 181 Light Grey</td><td>71 x 81 x 108 cm</td></tr>
+            <tr><td>Rochester — Dining Table Base</td><td>ISM-13110</td><td>Rattan; Kubu — Grey</td><td>77 x 77 x 77 cm</td></tr>
+            <tr><td>Seldon — Living Arm Chair</td><td>ISM-13089</td><td>Rattan; Kubu — Grey; Faithfull 181 Light Grey</td><td>83 x 91 x 89 cm</td></tr>
+            <tr><td>Seldon — Love Seat</td><td>ISM-13090</td><td>Rattan; Kubu — Grey; Faithfull 181 Light Grey</td><td>145 x 91 x 89 cm</td></tr>
+            <tr><td>Seldon — Coffee Table</td><td>ISM-13091</td><td>Rattan; Kubu — Grey</td><td>114 x 62 x 45 cm</td></tr>
+            <tr><td>Seldon — End Table</td><td>ISM-13092</td><td>Rattan; Kubu — Grey</td><td>62 x 62 x 57 cm</td></tr>
+            <tr><td>Amaris — Living Arm Chair</td><td>ISM-14050</td><td>Mahogany — Rustic Old Grey; Wicker 4 mm — White Wash; Faithfull 181 Light Grey</td><td>74 x 94 x 82,5 cm</td></tr>
+            <tr><td>Amaris — 2,5 Seater</td><td>ISM-14051</td><td>Mahogany — Rustic Old Grey; Wicker 4 mm — White Wash; Faithfull 181 Light Grey</td><td>171 x 94 x 82,5 cm</td></tr>
+            <tr><td>Caspian — Dining Table Base</td><td>ISM-15018</td><td>Semambu — Natural</td><td>43 x 43 x 75 cm</td></tr>
+            <tr><td>Caspian — Coffee Table</td><td>ISM-15019</td><td>Semambu — Natural</td><td>(2x) 43 x 43 x 43 cm</td></tr>
+            <tr><td>Caspian — Sofa Table</td><td>ISM-15020</td><td>Semambu — Natural</td><td>91,5 x 35,5 x 71 cm</td></tr>
+            <tr><td>Caspian — Side Table</td><td>ISM-15021</td><td>Semambu — Natural</td><td>35,5 x 35,3 x 60 cm</td></tr>
+          </tbody></table></div>
+        <div class="spec-scroll"><table class="spec-table">
+          <caption>Paper Loom</caption>
+          <thead><tr><th>Produk</th><th>Kode</th><th>Material / Finishing</th><th>Dimensi</th></tr></thead>
+          <tbody>
+            <tr><td>Altair — Dining Arm Chair</td><td>ISM-15023</td><td>Mahogany — Old Grey; Indigo Loom Black — Black Glaze; Sorento A01 Grey</td><td>60 x 57 x 80 cm</td></tr>
+            <tr><td>Troy — Dining Side Chair</td><td>ISM-15006</td><td>Mahogany — Java Brown; Indigo Loom Brown — Brown Glaze; New Madagaskar A08 Vintage</td><td>57 x 66 x 88 cm</td></tr>
+            <tr><td>Rococo — Dining Side Chair</td><td>ISM-15010</td><td>Semambu — Natural; Exotic Loom 3 mm — Antique Brown; Panama G42 Dark Brown</td><td>55 x 61 x 91 cm</td></tr>
+            <tr><td>Palmer — Dining Side Chair</td><td>ISM-15012</td><td>Mahogany — Old Grey; Exotic Loom 3 mm — Natural; Sorento A23 Taupe</td><td>47 x 60 x 92 cm</td></tr>
+            <tr><td>Homestead — Living Arm Chair</td><td>ISM-15004</td><td>Mahogany — Java Brown; Indigo Loom Brown — Brown Glaze; New Madagaskar A08 Vintage</td><td>76 x 89 x 96 cm</td></tr>
+            <tr><td>Homestead — 2 Seater</td><td>ISM-15005</td><td>Mahogany — Java Brown; Indigo Loom Brown — Brown Glaze; New Madagaskar A08 Vintage</td><td>135 x 91 x 96 cm</td></tr>
+            <tr><td>Livia — Dining Side Chair</td><td>ISM-15027</td><td>Mahogany — Java Brown; Indigo Loom Brown — Dark Brown Glaze; Panama G19 Brown Glaze</td><td>45,5 x 61,5 x 90 cm</td></tr>
+            <tr><td>Portman — Dining Side Chair</td><td>ISM-11035</td><td>Mahogany — Saddle Brown; Indigo Loom Brown — Brown Glaze; Arizona Cafe</td><td>44 x 45 x 103 cm</td></tr>
+            <tr><td>Portland — Dining Side Chair</td><td>ISM-11036</td><td>Mahogany — Rosetta Grey; Indigo Loom Black — Black Glaze; Arizona Charcoal</td><td>44 x 45 x 103 cm</td></tr>
+          </tbody></table></div>
+        <div class="spec-scroll"><table class="spec-table">
+          <caption>Rope</caption>
+          <thead><tr><th>Produk</th><th>Kode</th><th>Material / Finishing</th><th>Dimensi</th></tr></thead>
+          <tbody>
+            <tr><td>Lenovo — Living Arm Chair</td><td>ISM-15001</td><td>Mahogany — Hazel Brown; Tali — Mocha; Faithfull 181 Light Grey</td><td>66 x 75 x 79 cm</td></tr>
+            <tr><td>Lenovo — 3 Seater</td><td>ISM-14140</td><td>Mahogany — Hazel Brown; Tali — Mocha; Faithfull 181 Light Grey</td><td>180 x 75 x 79 cm</td></tr>
+            <tr><td>Fontaine — Dining Arm Chair</td><td>ISM-15026</td><td>Iron — Black; Tali — Rio; Wifera 091 Black</td><td>51 x 61 x 80 cm</td></tr>
+            <tr><td>Nabire — Dining Arm Chair</td><td>ISM-15022</td><td>Mahogany — Rustic Old Grey; Tali — Platinum; Sorento A01 Grey</td><td>68 x 60 x 79 cm</td></tr>
+            <tr><td>Leon — Dining Arm Chair</td><td>ISM-14134</td><td>Alu — Universal White; Tali — Tiramisu / Platinum; Wifera 091 Black</td><td>63 x 70 x 86 cm</td></tr>
+            <tr><td>Renova — Dining Arm Chair</td><td>ISM-14139</td><td>Iron — Black; Tali — Rainbow</td><td>59,5 x 60 x 90 cm</td></tr>
+            <tr><td>Evelyn — Dining Arm Chair</td><td>ISM-14136</td><td>Iron — Black; Tali — Candy Crush</td><td>55 x 60,5 x 83 cm</td></tr>
+            <tr><td>Jacqueline — Dining Arm Chair</td><td>ISM-14135</td><td>Mahogany — Hazel Brown; Tali — Mocha; Faithfull 181 Light Grey</td><td>55 x 65 x 82 cm</td></tr>
+            <tr><td>Cadiz — Dining Side Chair</td><td>ISM-14035</td><td>Iron — Black; Tali — Rio</td><td>57 x 59 x 91 cm</td></tr>
+            <tr><td>Jardin — Dining Arm Chair</td><td>ISM-14036</td><td>Teak — Natural; Tali — Rio; Faithfull 181 Light Grey</td><td>54 x 61 x 91,5 cm</td></tr>
+          </tbody></table></div>
+        <div class="spec-scroll"><table class="spec-table">
+          <caption>Bistro</caption>
+          <thead><tr><th>Produk</th><th>Kode</th><th>Material / Finishing</th><th>Dimensi</th></tr></thead>
+          <tbody>
+            <tr><td>Carnival — Dining Arm Chair</td><td>ISM-12033</td><td>Rattan — Cigar Brown; Synthetic Peel 7 mm — Pearl White / Ice Coffee</td><td>54 x 58 x 82 cm</td></tr>
+            <tr><td>Carnival — Round Dining Table</td><td>ISM-12034</td><td>Rattan — Cigar Brown; Synthetic Peel 7 mm — Pearl White / Ice Coffee</td><td>70 x 70 x 75 cm</td></tr>
+            <tr><td>Clyde — Dining Arm Chair</td><td>ISM-12027</td><td>Rattan — Natural; Synthetic Stripe 7 mm — Java / Natural</td><td>56 x 60 x 90 cm</td></tr>
+            <tr><td>Clyde — Round Dining Table</td><td>ISM-12028</td><td>Rattan — Natural; Synthetic Stripe 7 mm — Java / Natural</td><td>70 x 70 x 75 cm</td></tr>
+            <tr><td>Harbor — Dining Arm Chair</td><td>ISM-12024</td><td>Rattan — Natural; Synthetic Stripe 7 mm — Java / Natural</td><td>56 x 60 x 90,5 cm</td></tr>
+            <tr><td>Harbor — Round Dining Table</td><td>ISM-12025</td><td>Rattan — Natural; Synthetic Stripe 7 mm — Java / Natural</td><td>70 x 70 x 75 cm</td></tr>
+            <tr><td>Lady — Dining Side Chair</td><td>ISM-12031</td><td>Rattan — Natural; Synthetic Stripe 7 mm — Java / Harateak</td><td>46 x 55 x 87 cm</td></tr>
+            <tr><td>Lady — Square Dining Table</td><td>ISM-12032</td><td>Rattan — Natural; Synthetic Stripe 7 mm — Java / Harateak</td><td>70 x 70 x 75 cm</td></tr>
+            <tr><td>Magnolia — Dining Arm Chair</td><td>ISM-12029</td><td>Rattan — Brown Caramel; Synthetic Peel 7 mm — Burgundy / Beige</td><td>56 x 61 x 93 cm</td></tr>
+            <tr><td>Magnolia — Square Dining Table</td><td>ISM-12030</td><td>Rattan — Brown Caramel; Synthetic Peel 7 mm — Burgundy / Beige</td><td>70 x 70 x 75 cm</td></tr>
+            <tr><td>Oxon — Dining Side Chair</td><td>ISM-12019</td><td>Rattan — Natural; Synthetic Stripe 7 mm — Java / Harateak</td><td>47 x 58 x 90 cm</td></tr>
+            <tr><td>Oxon — Square Dining Table</td><td>ISM-12020</td><td>Rattan — Natural; Synthetic Stripe 7 mm — Java / Harateak</td><td>70 x 70 x 75 cm</td></tr>
+            <tr><td>Reston — Dining Side Chair</td><td>ISM-12021</td><td>Rattan — Cigar Brown; Synthetic Peel 7 mm — Pearl White / Ice Coffee</td><td>46,5 x 58 x 90 cm</td></tr>
+            <tr><td>Reston — Round Dining Table</td><td>ISM-12022</td><td>Rattan — Cigar Brown; Synthetic Peel 7 mm — Pearl White / Ice Coffee</td><td>70 x 70 x 75 cm</td></tr>
+            <tr><td>Sudley — Dining Arm Chair</td><td>ISM-12017</td><td>Rattan — Cigar Brown; Synthetic Stripe 7 mm — Java / Natural</td><td>57 x 60 x 95 cm</td></tr>
+            <tr><td>Sudley — Square Dining Table</td><td>ISM-12018</td><td>Rattan — Cigar Brown; Synthetic Stripe 7 mm — Java / Natural</td><td>70 x 70 x 75 cm</td></tr>
+            <tr><td>Sydney — Dining Arm Chair</td><td>ISM-12038</td><td>Rattan — Natural; Synthetic Peel 7 mm — Dark Green / Beige</td><td>57 x 60 x 95 cm</td></tr>
+            <tr><td>Sydney — Square Dining Table</td><td>ISM-12039</td><td>Rattan — Natural; Synthetic Peel 7 mm — Dark Green / Beige</td><td>70 x 70 x 75 cm</td></tr>
+            <tr><td>Tucson — Dining Side Chair</td><td>ISM-12036</td><td>Rattan — Cigar Brown; Synthetic Peel 7 mm — Burgundy / Beige</td><td>47 x 58 x 80 cm</td></tr>
+            <tr><td>Tucson — Round Dining Table</td><td>ISM-12037</td><td>Rattan — Cigar Brown; Synthetic Peel 7 mm — Burgundy / Beige</td><td>70 x 70 x 75 cm</td></tr>
+          </tbody></table></div>
+        <div class="spec-scroll"><table class="spec-table">
+          <caption>Wooden</caption>
+          <thead><tr><th>Produk</th><th>Kode</th><th>Material / Finishing</th><th>Dimensi</th></tr></thead>
+          <tbody>
+            <tr><td>Roro — Chest</td><td>ISM-14119</td><td>Teak — Hazel Brown / Snow White</td><td>110 x 50 x 90 cm</td></tr>
+            <tr><td>Roro — Bed 180 x 200</td><td>ISM-14118</td><td>Teak — Hazel Brown / Snow White</td><td>188 x 218 x 100 cm</td></tr>
+            <tr><td>Roro — Coffee Table</td><td>ISM-14126</td><td>Teak — Hazel Brown</td><td>130 x 70 x 45 cm</td></tr>
+            <tr><td>Roro — Dining Table</td><td>ISM-14127</td><td>Teak — Hazel Brown</td><td>160 x 80 x 76 cm</td></tr>
+            <tr><td>Roro — Night Stand</td><td>ISM-14122</td><td>Teak — Hazel Brown / Snow White</td><td>50 x 50 x 55 cm</td></tr>
+            <tr><td>Roro — Side Board</td><td>ISM-14123</td><td>Teak — Hazel Brown / Snow White</td><td>160 x 45 x 90 cm</td></tr>
+            <tr><td>Roro — TV Cabinet</td><td>ISM-14124</td><td>Teak — Hazel Brown / Snow White</td><td>160 x 45 x 45 cm</td></tr>
+            <tr><td>Roro — Wardrobe</td><td>ISM-14125</td><td>Teak — Hazel Brown / Snow White</td><td>110 x 50 x 170 cm</td></tr>
+            <tr><td>Terracio — Chest</td><td>ISM-14109</td><td>Teak — Thin Grey</td><td>100 x 50 x 89,5 cm</td></tr>
+            <tr><td>Terracio — Bed 180 x 200</td><td>ISM-14108</td><td>Teak — Thin Grey</td><td>188 x 218 x 78 cm</td></tr>
+            <tr><td>Terracio — Dining Table</td><td>ISM-14111</td><td>Teak — Thin Grey</td><td>180 x 90 x 76 cm</td></tr>
+            <tr><td>Terracio — TV Cabinet</td><td>ISM-14116</td><td>Teak — Thin Grey</td><td>140 x 45 x 45 cm</td></tr>
+            <tr><td>Terracio — Storage Cupboard</td><td>ISM-14115</td><td>Teak — Thin Grey</td><td>110 x 45 x 165 cm</td></tr>
+            <tr><td>Hamilton — Night Stand</td><td>ISM-13044</td><td>Acacia — Dark Chateau; Sanded Peel — Dark Chateau</td><td>66 x 46 x 80 cm</td></tr>
+            <tr><td>Hamilton — Coffee Table</td><td>ISM-13046</td><td>Acacia — Dark Chateau; Sanded Peel — Dark Chateau</td><td>122 x 71 x 48 cm</td></tr>
+            <tr><td>Hamilton — High Dresser</td><td>ISM-13048</td><td>Acacia — Dark Chateau; Sanded Peel — Dark Chateau</td><td>107 x 46 x 183 cm</td></tr>
+            <tr><td>Hamilton — Side Board</td><td>ISM-13050</td><td>Acacia — Dark Chateau; Sanded Peel — Dark Chateau</td><td>147 x 46 x 101,5 cm</td></tr>
+            <tr><td>Chantal — Small Cabinet</td><td>ISM-13059</td><td>Teak — Onyx Grey</td><td>65 x 38 x 161 cm</td></tr>
+            <tr><td>Chantal — Medium Cabinet</td><td>ISM-13060</td><td>Teak — Onyx Grey</td><td>65 x 38 x 179,5 cm</td></tr>
+            <tr><td>Chantal — Large Cabinet</td><td>ISM-13061</td><td>Teak — Onyx Grey</td><td>97 x 40 x 198 cm</td></tr>
+            <tr><td>Chantal — Coffee Table</td><td>ISM-13065</td><td>Teak — Onyx Grey</td><td>130 x 70 x 45 cm</td></tr>
+            <tr><td>Premiere — Small Cabinet</td><td>ISM-11267</td><td>Teak — Rosetta Grey</td><td>50 x 38 x 160 cm</td></tr>
+            <tr><td>Premiere — Medium Cabinet</td><td>ISM-11269</td><td>Teak — Rosetta Grey</td><td>65 x 40 x 178 cm</td></tr>
+            <tr><td>Premiere — Large Cabinet</td><td>ISM-11265</td><td>Teak — Rosetta Grey</td><td>90 x 40 x 178 cm</td></tr>
+            <tr><td>Premiere — Low TV Stand</td><td>ISM-11268</td><td>Teak — Rosetta Grey</td><td>145 x 40 x 50 cm</td></tr>
+            <tr><td>Premiere — Side Board</td><td>ISM-11266</td><td>Teak — Rosetta Grey</td><td>160 x 40 x 65 cm</td></tr>
+            <tr><td>Miguel — Dining Table Base</td><td>ISM-15014</td><td>Teak — Natural</td><td>43 x 43 x 75 cm</td></tr>
+            <tr><td>Miguel — Coffee Table</td><td>ISM-15015</td><td>Teak — Natural</td><td>(2x) 43 x 43 x 43 cm</td></tr>
+            <tr><td>Miguel — Sofa Table</td><td>ISM-15016</td><td>Teak — Natural</td><td>91,5 x 35,5 x 71 cm</td></tr>
+            <tr><td>Miguel — Side Table</td><td>ISM-15017</td><td>Teak — Natural</td><td>35,5 x 35,3 x 60 cm</td></tr>
+          </tbody></table></div>
       </div>
     </div>
   </section>
@@ -460,13 +726,13 @@
           <address>
             BSD Sektor VII Blok O No. 80,<br />
             Jl. Raya Serpong, BSD City,<br />
-            Tangerang 15322, Banten
+            Tangerang 15320, Banten
           </address>
           <dl>
             <div class="row"><dt>Telp</dt><dd><a href="tel:+62215371228">+62 21 537 1228</a></dd></div>
             <div class="row"><dt>Fax</dt><dd>+62 21 537 1117</dd></div>
           </dl>
-          <a class="dir" href="https://www.google.com/maps/search/?api=1&query=BSD+Sektor+VII+Blok+O+No.+80+Jl.+Raya+Serpong+BSD+City+Tangerang+15322" target="_blank" rel="noopener">Lihat lokasi di Google Maps →</a>
+          <a class="dir" href="https://www.google.com/maps/search/?api=1&query=BSD+Sektor+VII+Blok+O+No.+80+Jl.+Raya+Serpong+BSD+City+Tangerang+15320" target="_blank" rel="noopener">Lihat lokasi di Google Maps →</a>
         </article>
       </div>
 
@@ -490,7 +756,9 @@
     </div>
     <div>
       <a href="#tentang">Tentang</a> · <a href="#koleksi">Koleksi</a> · <a href="#pabrik">Pabrik</a> · <a href="#kontak">Kontak</a><br />
-      <span>© CV. Indosurya Mahakam</span>
+      <span>© CV. Indosurya Mahakam</span><br />
+      <span>Katalog berdasarkan Indosurya Mahakam Magazine (2015)</span><br />
+      <span>Email: <a href="mailto:inquiry@indosuryafurniture.com">inquiry@indosuryafurniture.com</a></span>
     </div>
   </div>
 </footer>
@@ -512,8 +780,22 @@
     });
   });
 
-  // Collection filter
-  var chips = document.querySelectorAll('.chip');
+  // Catalog collection filter (PDF 2015)
+  var catChips = document.querySelectorAll('.cat-chip');
+  var catGroups = document.querySelectorAll('.catalog-group');
+  catChips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      catChips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-collection');
+      catGroups.forEach(function(g){
+        g.hidden = (f !== 'all' && g.getAttribute('data-collection') !== f);
+      });
+    });
+  });
+
+  // Collection filter (room cards only; catalog chips are separate)
+  var chips = document.querySelectorAll('.filters .chip');
   var cards = document.querySelectorAll('#collectionGrid .card');
   chips.forEach(function(chip){
     chip.addEventListener('click', function(){
