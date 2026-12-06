@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eyangmuse.github.io/cv-indosurya-mahakam/sitemap.xml
